@@ -42,7 +42,4 @@ CREATE TABLE payments (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-VALUES (1, 'UPI', 'completed', 21000);
-SELECT * FROM orders;
-SELECT * FROM order_items;
-SELECT * FROM payments;
+
